@@ -1,0 +1,16 @@
+
+.analyst-container {
+  padding: 30px;
+}
+
+.analyst-container h1 {
+  color: #8e44ad;
+}
+
+.report-box {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
